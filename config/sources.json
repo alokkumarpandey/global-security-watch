@@ -1,0 +1,88 @@
+{
+  "sources": [
+    {
+      "id": "cisa-advisories", "name": "CISA Advisories", "homepage": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+      "endpoint": "https://www.cisa.gov/cybersecurity-advisories/all.xml", "adapter": "rss",
+      "allowedHosts": ["www.cisa.gov"], "enabled": true, "sourceType": "government", "reuseMode": "permitted-feed-excerpt",
+      "termsUrl": "https://www.cisa.gov/privacy-policy", "reviewedAt": "2026-12-16", "maxBytes": 6291456,
+      "minFetchIntervalMinutes": 30, "defaultCategory": "advisory", "lockCategory": false,
+      "approval": { "approvedBy": "Alok Kumar Pandey", "approvedAt": "2026-12-16", "notes": "US federal government work; endpoint verified 2026-12-16 (RSS, ~3 MB, 30 items)." }
+    },
+    {
+      "id": "cisa-kev", "name": "CISA Known Exploited Vulnerabilities", "homepage": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "endpoint": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json", "adapter": "cisa-kev",
+      "allowedHosts": ["www.cisa.gov"], "enabled": true, "sourceType": "government", "reuseMode": "permitted-feed-excerpt",
+      "termsUrl": "https://www.cisa.gov/privacy-policy", "reviewedAt": "2026-12-16", "maxBytes": 6291456,
+      "minFetchIntervalMinutes": 60, "defaultCategory": "vulnerability", "lockCategory": true,
+      "approval": { "approvedBy": "Alok Kumar Pandey", "approvedAt": "2026-12-16", "notes": "US federal government data catalogue; endpoint verified 2026-12-16 (JSON, ~1.9 MB)." }
+    },
+    {
+      "id": "ncsc-uk", "name": "UK NCSC", "homepage": "https://www.ncsc.gov.uk/",
+      "endpoint": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml", "adapter": "rss",
+      "allowedHosts": ["www.ncsc.gov.uk"], "enabled": true, "sourceType": "government", "reuseMode": "permitted-feed-excerpt",
+      "termsUrl": "https://www.ncsc.gov.uk/section/about-ncsc/terms-and-conditions", "reviewedAt": "2026-12-16",
+      "minFetchIntervalMinutes": 60, "defaultCategory": "advisory", "lockCategory": false,
+      "approval": { "approvedBy": "Alok Kumar Pandey", "approvedAt": "2026-12-16", "notes": "UK government (Crown copyright; check Open Government Licence coverage). Endpoint verified 2026-12-16." }
+    },
+    {
+      "id": "github-status", "name": "GitHub Status", "homepage": "https://www.githubstatus.com/",
+      "endpoint": "https://www.githubstatus.com/api/v2/incidents.json", "adapter": "statuspage",
+      "allowedHosts": ["www.githubstatus.com"], "incidentUrlTemplate": "https://www.githubstatus.com/incidents/{id}",
+      "enabled": true, "sourceType": "official-status", "reuseMode": "factual-template",
+      "termsUrl": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service", "reviewedAt": "2026-12-16",
+      "minFetchIntervalMinutes": 30, "defaultCategory": "outage", "lockCategory": true,
+      "approval": { "approvedBy": "Alok Kumar Pandey", "approvedAt": "2026-12-16", "notes": "Public status API. Only structured fields used (incident name, status, impact, components)." }
+    },
+    {
+      "id": "cloudflare-status", "name": "Cloudflare Status", "homepage": "https://www.cloudflarestatus.com/",
+      "endpoint": "https://www.cloudflarestatus.com/api/v2/incidents.json", "adapter": "statuspage",
+      "allowedHosts": ["www.cloudflarestatus.com"], "incidentUrlTemplate": "https://www.cloudflarestatus.com/incidents/{id}",
+      "enabled": true, "sourceType": "official-status", "reuseMode": "factual-template",
+      "termsUrl": "https://www.cloudflare.com/website-terms/", "reviewedAt": "2026-12-16",
+      "minFetchIntervalMinutes": 30, "defaultCategory": "outage", "lockCategory": true,
+      "approval": { "approvedBy": "Alok Kumar Pandey", "approvedAt": "2026-12-16", "notes": "Public status API, structured fields only." }
+    },
+    {
+      "id": "openai-status", "name": "OpenAI Status", "homepage": "https://status.openai.com/",
+      "endpoint": "https://status.openai.com/api/v2/incidents.json", "adapter": "statuspage",
+      "allowedHosts": ["status.openai.com"], "incidentUrlTemplate": "https://status.openai.com/incidents/{id}",
+      "enabled": true, "sourceType": "official-status", "reuseMode": "factual-template",
+      "termsUrl": "https://openai.com/policies/terms-of-use/", "reviewedAt": "2026-12-16",
+      "minFetchIntervalMinutes": 30, "defaultCategory": "outage", "lockCategory": true,
+      "approval": { "approvedBy": "Alok Kumar Pandey", "approvedAt": "2026-12-16", "notes": "Public status API (Statuspage-compatible JSON), structured fields only." }
+    },
+    {
+      "id": "gcp-status", "name": "Google Cloud Status", "homepage": "https://status.cloud.google.com/",
+      "endpoint": "https://status.cloud.google.com/incidents.json", "adapter": "gcp-status",
+      "allowedHosts": ["status.cloud.google.com"], "incidentUrlTemplate": "https://status.cloud.google.com/incidents/{id}",
+      "enabled": true, "sourceType": "official-status", "reuseMode": "factual-template",
+      "termsUrl": "https://policies.google.com/terms", "reviewedAt": "2026-12-16",
+      "minFetchIntervalMinutes": 30, "defaultCategory": "outage", "lockCategory": true,
+      "approval": { "approvedBy": "Alok Kumar Pandey", "approvedAt": "2026-12-16", "notes": "Public status JSON, structured fields only." }
+    },
+    {
+      "id": "aws-status", "name": "AWS Health Dashboard", "homepage": "https://health.aws.amazon.com/health/status",
+      "endpoint": "https://status.aws.amazon.com/rss/all.rss", "adapter": "rss",
+      "allowedHosts": ["status.aws.amazon.com", "health.aws.amazon.com"], "enabled": true, "sourceType": "official-status", "reuseMode": "factual-template",
+      "termsUrl": "https://aws.amazon.com/terms/", "reviewedAt": "2026-12-16",
+      "minFetchIntervalMinutes": 30, "defaultCategory": "outage", "lockCategory": true,
+      "approval": { "approvedBy": "Alok Kumar Pandey", "approvedAt": "2026-12-16", "notes": "Public status RSS. Headline only; AWS prose is not reused." }
+    },
+    {
+      "id": "azure-status", "name": "Azure Status", "homepage": "https://azure.status.microsoft/en-us/status/",
+      "endpoint": "https://azure.status.microsoft/en-us/status/feed/", "adapter": "rss",
+      "allowedHosts": ["azure.status.microsoft"], "enabled": true, "sourceType": "official-status", "reuseMode": "factual-template",
+      "termsUrl": "https://www.microsoft.com/en-us/legal/terms-of-use", "reviewedAt": "2026-12-16",
+      "minFetchIntervalMinutes": 30, "defaultCategory": "outage", "lockCategory": true,
+      "approval": { "approvedBy": "Alok Kumar Pandey", "approvedAt": "2026-12-16", "notes": "Public status RSS (empty when there is no active incident). Headline only." }
+    },
+    { "id": "the-hacker-news", "name": "The Hacker News", "homepage": "https://thehackernews.com/", "endpoint": null, "adapter": "rss", "allowedHosts": ["thehackernews.com"], "enabled": false, "sourceType": "publisher", "reuseMode": "disabled", "termsUrl": null, "reviewedAt": null, "minFetchIntervalMinutes": 30, "defaultCategory": "security-news", "lockCategory": false, "approval": { "approvedBy": null, "approvedAt": null, "notes": "Publisher: needs written permission or clear feed licence before enabling." } },
+    { "id": "bleepingcomputer", "name": "BleepingComputer", "homepage": "https://www.bleepingcomputer.com/", "endpoint": null, "adapter": "rss", "allowedHosts": ["www.bleepingcomputer.com"], "enabled": false, "sourceType": "publisher", "reuseMode": "disabled", "termsUrl": null, "reviewedAt": null, "minFetchIntervalMinutes": 30, "defaultCategory": "security-news", "lockCategory": false, "approval": { "approvedBy": null, "approvedAt": null, "notes": "Publisher: pending review." } },
+    { "id": "krebsonsecurity", "name": "KrebsOnSecurity", "homepage": "https://krebsonsecurity.com/", "endpoint": null, "adapter": "rss", "allowedHosts": ["krebsonsecurity.com"], "enabled": false, "sourceType": "publisher", "reuseMode": "disabled", "termsUrl": null, "reviewedAt": null, "minFetchIntervalMinutes": 60, "defaultCategory": "security-news", "lockCategory": false, "approval": { "approvedBy": null, "approvedAt": null, "notes": "Publisher: pending review." } },
+    { "id": "securityweek", "name": "SecurityWeek", "homepage": "https://www.securityweek.com/", "endpoint": null, "adapter": "rss", "allowedHosts": ["www.securityweek.com"], "enabled": false, "sourceType": "publisher", "reuseMode": "disabled", "termsUrl": null, "reviewedAt": null, "minFetchIntervalMinutes": 30, "defaultCategory": "security-news", "lockCategory": false, "approval": { "approvedBy": null, "approvedAt": null, "notes": "Publisher: pending review." } },
+    { "id": "dark-reading", "name": "Dark Reading", "homepage": "https://www.darkreading.com/", "endpoint": null, "adapter": "rss", "allowedHosts": ["www.darkreading.com"], "enabled": false, "sourceType": "publisher", "reuseMode": "disabled", "termsUrl": null, "reviewedAt": null, "minFetchIntervalMinutes": 30, "defaultCategory": "security-news", "lockCategory": false, "approval": { "approvedBy": null, "approvedAt": null, "notes": "Publisher: pending review." } },
+    { "id": "the-record", "name": "The Record", "homepage": "https://therecord.media/", "endpoint": null, "adapter": "rss", "allowedHosts": ["therecord.media"], "enabled": false, "sourceType": "publisher", "reuseMode": "disabled", "termsUrl": null, "reviewedAt": null, "minFetchIntervalMinutes": 30, "defaultCategory": "security-news", "lockCategory": false, "approval": { "approvedBy": null, "approvedAt": null, "notes": "Publisher: pending review." } },
+    { "id": "microsoft-security", "name": "Microsoft Security Response Center", "homepage": "https://msrc.microsoft.com/blog/", "endpoint": null, "adapter": "rss", "allowedHosts": ["msrc.microsoft.com"], "enabled": false, "sourceType": "vendor", "reuseMode": "disabled", "termsUrl": "https://www.microsoft.com/en-us/legal/terms-of-use", "reviewedAt": null, "minFetchIntervalMinutes": 60, "defaultCategory": "advisory", "lockCategory": false, "approval": { "approvedBy": null, "approvedAt": null, "notes": "Old feed URL now redirects to an HTML page (checked 2026-12-16); find current feed first." } },
+    { "id": "nist-nvd", "name": "NIST NVD", "homepage": "https://nvd.nist.gov/", "endpoint": null, "adapter": "rss", "allowedHosts": ["nvd.nist.gov"], "enabled": false, "sourceType": "government", "reuseMode": "disabled", "termsUrl": null, "reviewedAt": null, "minFetchIntervalMinutes": 120, "defaultCategory": "vulnerability", "lockCategory": true, "approval": { "approvedBy": null, "approvedAt": null, "notes": "Left off on purpose: 100+ new CVEs a day would swamp the page. CISA KEV covers the exploited subset." } }
+  ]
+}

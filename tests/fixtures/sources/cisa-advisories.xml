@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel><title>All CISA Advisories (sample)</title><link>https://example.org/</link><description>Sample fixture</description>
+<item><title>Sample Alert: Phishing Campaign Impersonating ExampleSoft</title><link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-300a</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/aa26-300a.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;This sample advisory describes activity observed against ExampleSoft customers. Organizations should review the listed mitigations.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Wed, 16 Dec 26 06:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90000</guid></item>
+<item><title>Contoso Industrial SCADA Server</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-301-02</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/icsa-26-301-02.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Contoso Industrial SCADA Server versions before 4.1 are affected by an authentication bypass vulnerability that could allow remote access. Contoso Industrial has released updates and recommends users apply them.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Tue, 15 Dec 26 00:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90001</guid></item>
+<item><title>Fabrikam Controls PLC Firmware</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-302-03</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/icsa-26-302-03.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Fabrikam Controls PLC Firmware versions before 4.2 are affected by a path traversal vulnerability that could expose configuration files. Fabrikam Controls has released updates and recommends users apply them.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Sun, 13 Dec 26 18:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90002</guid></item>
+<item><title>Sample Joint Advisory: Ransomware Actor Targets Northwind Systems Customers</title><link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-303a</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/aa26-303a.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;This sample advisory describes activity observed against Northwind Systems customers. Organizations should review the listed mitigations.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Sat, 12 Dec 26 12:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90003</guid></item>
+<item><title>Tailspin Networks Web Console</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-304-05</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/icsa-26-304-05.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Tailspin Networks Web Console versions before 4.4 are affected by multiple vulnerabilities that could allow an attacker to execute arbitrary code. Tailspin Networks has released updates and recommends users apply them.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Fri, 11 Dec 26 06:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90004</guid></item>
+<item><title>Adatum Energy HMI Panel</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-305-06</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/icsa-26-305-06.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Adatum Energy HMI Panel versions before 4.5 are affected by an authentication bypass vulnerability that could allow remote access. Adatum Energy has released updates and recommends users apply them.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Thu, 10 Dec 26 00:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90005</guid></item>
+<item><title>Sample Guidance: Securing AI Model Deployments at Litware Medical</title><link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-306a</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/aa26-306a.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;This sample advisory describes activity observed against Litware Medical customers. Organizations should review the listed mitigations.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Tue, 08 Dec 26 18:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90006</guid></item>
+<item><title>Proseware File Transfer Server</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-307-08</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/icsa-26-307-08.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Proseware File Transfer Server versions before 4.7 are affected by a denial-of-service vulnerability in its network stack. Proseware has released updates and recommends users apply them.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Mon, 07 Dec 26 12:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90007</guid></item>
+<item><title>Wingtip Devices Router OS</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-308-09</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/icsa-26-308-09.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Wingtip Devices Router OS versions before 4.8 are affected by multiple vulnerabilities that could allow an attacker to execute arbitrary code. Wingtip Devices has released updates and recommends users apply them.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Sun, 06 Dec 26 06:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90008</guid></item>
+<item><title>Sample Alert: Phishing Campaign Impersonating Woodgrove Payments</title><link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-309a</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/aa26-309a.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;This sample advisory describes activity observed against Woodgrove Payments customers. Organizations should review the listed mitigations.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Sat, 05 Dec 26 00:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90009</guid></item>
+<item><title>ExampleSoft Gateway</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-310-02</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/icsa-26-310-02.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;ExampleSoft Gateway versions before 4.10 are affected by a path traversal vulnerability that could expose configuration files. ExampleSoft has released updates and recommends users apply them.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Thu, 03 Dec 26 18:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90010</guid></item>
+<item><title>Contoso Industrial SCADA Server</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-311-03</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/icsa-26-311-03.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Contoso Industrial SCADA Server versions before 4.11 are affected by a denial-of-service vulnerability in its network stack. Contoso Industrial has released updates and recommends users apply them.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Wed, 02 Dec 26 12:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90011</guid></item>
+<item><title>Sample Alert: Phishing Campaign Impersonating Fabrikam Controls</title><link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-312a</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/aa26-312a.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;This sample advisory describes activity observed against Fabrikam Controls customers. Organizations should review the listed mitigations.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Tue, 01 Dec 26 06:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90012</guid></item>
+<item><title>Northwind Systems VPN Appliance</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-313-05</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/icsa-26-313-05.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Northwind Systems VPN Appliance versions before 4.13 are affected by an authentication bypass vulnerability that could allow remote access. Northwind Systems has released updates and recommends users apply them.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Mon, 30 Nov 26 00:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90013</guid></item>
+<item><title>Tailspin Networks Web Console</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-314-06</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/icsa-26-314-06.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Tailspin Networks Web Console versions before 4.14 are affected by a path traversal vulnerability that could expose configuration files. Tailspin Networks has released updates and recommends users apply them.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Sat, 28 Nov 26 18:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90014</guid></item>
+<item><title>Sample Alert: Phishing Campaign Impersonating Adatum Energy</title><link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-315a</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/aa26-315a.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;This sample advisory describes activity observed against Adatum Energy customers. Organizations should review the listed mitigations.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Fri, 27 Nov 26 12:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90015</guid></item>
+<item><title>Litware Medical Imaging Suite</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-08</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/icsa-26-316-08.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Litware Medical Imaging Suite versions before 4.16 are affected by multiple vulnerabilities that could allow an attacker to execute arbitrary code. Litware Medical has released updates and recommends users apply them.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Thu, 26 Nov 26 06:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90016</guid></item>
+<item><title>Proseware File Transfer Server</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-317-09</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/icsa-26-317-09.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Proseware File Transfer Server versions before 4.17 are affected by an authentication bypass vulnerability that could allow remote access. Proseware has released updates and recommends users apply them.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Wed, 25 Nov 26 00:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90017</guid></item>
+<item><title>Sample Alert: Phishing Campaign Impersonating Wingtip Devices</title><link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-318a</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/aa26-318a.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;This sample advisory describes activity observed against Wingtip Devices customers. Organizations should review the listed mitigations.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Mon, 23 Nov 26 18:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90018</guid></item>
+<item><title>Woodgrove Payments Card Terminal</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-319-02</link><description>&lt;p&gt;&lt;a href="https://example.org/csaf/icsa-26-319-02.json"&gt;&lt;strong&gt;View CSAF&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Summary&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Woodgrove Payments Card Terminal versions before 4.19 are affected by a denial-of-service vulnerability in its network stack. Woodgrove Payments has released updates and recommends users apply them.&lt;/strong&gt;&lt;/p&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;CVSS 9.8&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;script&gt;alert(1)&lt;/script&gt;</description><pubDate>Sun, 22 Nov 26 12:00:00 +0000</pubDate><dc:creator>CISA</dc:creator><guid isPermaLink="false">/node/90019</guid></item>
+<item><title>Off-site link should be rejected</title><link>https://evil.example.net/x</link><description>x</description><pubDate>Wed, 16 Dec 26 10:00:00 +0000</pubDate><guid>/node/99998</guid></item>
+<item><title>Register now for our sample webinar</title><link>https://www.cisa.gov/news-events/webinar-sample</link><description>x</description><pubDate>Wed, 16 Dec 26 09:00:00 +0000</pubDate><guid>/node/99999</guid></item>
+</channel></rss>

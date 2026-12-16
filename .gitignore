@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/
+.astro/
+.tools/
+test-results/
+playwright-report/
+*.log

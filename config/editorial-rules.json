@@ -1,0 +1,6 @@
+{
+  "excludeKeywords": ["webinar", "sponsored", "giveaway", "discount", "register now", "podcast episode"],
+  "denyIds": [],
+  "denyUrls": [],
+  "overrides": {}
+}

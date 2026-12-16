@@ -1,0 +1,57 @@
+[
+ {
+  "id": "SampleGcp1",
+  "number": "1",
+  "begin": "2026-12-15T06:00:00.000Z",
+  "created": "2026-12-15T07:00:00.000Z",
+  "modified": "2026-12-16T07:00:00.000Z",
+  "external_desc": "Multiple services experiencing issues in sample-region1",
+  "affected_products": [
+   {
+    "title": "Compute Engine",
+    "id": "a"
+   },
+   {
+    "title": "Cloud Storage",
+    "id": "b"
+   }
+  ],
+  "most_recent_update": {
+   "status": "SERVICE_DISRUPTION",
+   "text": "Long provider prose."
+  }
+ },
+ {
+  "id": "SampleGcp2",
+  "number": "2",
+  "begin": "2026-12-08T04:00:00.000Z",
+  "created": "2026-12-08T05:00:00.000Z",
+  "end": "2026-12-08T14:00:00.000Z",
+  "modified": "2026-12-10T06:00:00.000Z",
+  "external_desc": "Cloud SQL connection failures",
+  "affected_products": [
+   {
+    "title": "Cloud SQL",
+    "id": "c"
+   }
+  ],
+  "most_recent_update": {
+   "status": "AVAILABLE",
+   "text": "x"
+  }
+ },
+ {
+  "id": "SampleGcp3",
+  "number": "3",
+  "begin": "2026-05-30T12:00:00.000Z",
+  "created": "2026-05-30T12:00:00.000Z",
+  "end": "2026-05-31T12:00:00.000Z",
+  "modified": "2026-05-31T12:00:00.000Z",
+  "external_desc": "Old incident outside retention",
+  "affected_products": [],
+  "most_recent_update": {
+   "status": "AVAILABLE",
+   "text": "x"
+  }
+ }
+]

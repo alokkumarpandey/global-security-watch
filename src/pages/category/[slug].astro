@@ -1,0 +1,23 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Layout from '../../layouts/Layout.astro';
+import NewsCard from '../../components/NewsCard.astro';
+import { categoryCounts, news } from '../../lib/data.ts';
+import { joinBase } from '../../lib/format.ts';
+import { site } from '../../lib/schema.ts';
+
+export const getStaticPaths = (() => categoryCounts.map((c) => ({ params: { slug: c.slug }, props: { label: c.label, count: c.count } }))) satisfies GetStaticPaths;
+const { slug } = Astro.params;
+const { label, count } = Astro.props;
+const items = news.filter((n) => n.category === slug).slice(0, site.pageSize);
+const base = import.meta.env.BASE_URL;
+---
+<Layout title={label} description={`${label}: latest stories on ${site.name}.`}>
+  <h1 class="page-title">{label}</h1>
+  <p class="lede">{count} {count === 1 ? 'story' : 'stories'} in the last {site.retention.newsDays} days.</p>
+  {items.length === 0 && <p class="empty">No stories in this category right now.</p>}
+  <ol class="news-list">{items.map((item) => <NewsCard item={item} />)}</ol>
+  {count > items.length && (
+    <p class="more"><a href={`${joinBase(base)}?category=${slug}`}>See all {count} {label.toLowerCase()} stories →</a></p>
+  )}
+</Layout>

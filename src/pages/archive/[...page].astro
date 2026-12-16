@@ -1,0 +1,18 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Layout from '../../layouts/Layout.astro';
+import NewsCard from '../../components/NewsCard.astro';
+import Pager from '../../components/Pager.astro';
+import { news } from '../../lib/data.ts';
+import { site } from '../../lib/schema.ts';
+
+export const getStaticPaths = (({ paginate }) => paginate(news, { pageSize: site.pageSize })) satisfies GetStaticPaths;
+const { page } = Astro.props;
+---
+<Layout title={page.currentPage === 1 ? 'Archive' : `Archive, page ${page.currentPage}`} description={`All stories kept in the rolling ${site.retention.newsDays}-day archive.`}>
+  <h1 class="page-title">Archive{page.currentPage > 1 && `, page ${page.currentPage}`}</h1>
+  <p class="lede">Every story from the last {site.retention.newsDays} days, newest first ({page.total} in total). Older stories are removed automatically.</p>
+  {page.total === 0 && <p class="empty">No stories yet.</p>}
+  <ol class="news-list">{page.data.map((item) => <NewsCard item={item} />)}</ol>
+  <Pager prev={page.url.prev} next={page.url.next} current={page.currentPage} last={page.lastPage} />
+</Layout>

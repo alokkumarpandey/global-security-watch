@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { site } from '../lib/schema.ts';
+---
+<Layout title="Editorial and corrections policy" description="How stories are chosen, labelled, corrected and removed.">
+  <article class="prose">
+    <h1 class="page-title">Editorial and corrections policy</h1>
+    <h2>What we include</h2>
+    <p>Cybersecurity incidents, data breaches, ransomware, vulnerabilities, security advisories, service outages, AI security and financial-technology security, from approved sources only. Marketing, sponsored content and general news are excluded.</p>
+    <h2>What we show for each story</h2>
+    <ul>
+      <li>The original headline, the source, the publication date (or “Date unavailable” when the source gives none), a category and a label.</li>
+      <li>At most a 40-word factual description. It is taken only from sources whose terms allow it, or written by us from structured status fields such as “resolved, minor impact”. If there is not enough reliable information, we show no description rather than invent one.</li>
+      <li>A direct link to the original page. We do not copy articles or images, embed publisher pages, or get around paywalls.</li>
+    </ul>
+    <h2>Accuracy and attribution</h2>
+    <p>Claims stay attributed to whoever made them. We avoid sensational wording, do not publish exploit instructions, and do not include personal data. An organisation's own statement is labelled as such and is not treated as independent confirmation.</p>
+    <h2>Corrections and removals</h2>
+    <p>If a story is wrong, misattributed, or should not be listed, <a href={site.correctionsUrl} rel="noopener noreferrer">open a correction request</a>. Please do not include passwords, personal data or private incident details in a public request.</p>
+    <p>Corrections are applied on the next refresh and every refresh after it, so a removed story cannot come back. Copies kept by search engines, feed readers or archives are outside our control.</p>
+    <h2>Sources</h2>
+    <p>A source is only collected after its terms have been reviewed and reuse is approved. Sources can be switched off at any time, for example on a publisher's request.</p>
+  </article>
+</Layout>

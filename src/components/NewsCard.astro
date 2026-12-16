@@ -1,0 +1,33 @@
+---
+// Keep this markup in step with renderCard() in src/scripts/feed.ts.
+import { categoryLabel } from '../lib/data.ts';
+import { STATUS_LABEL, VERIFICATION_LABEL, formatUtc, joinBase } from '../lib/format.ts';
+import type { NewsItem } from '../lib/schema.ts';
+
+interface Props { item: NewsItem; headingLevel?: 'h2' | 'h3' }
+const { item, headingLevel = 'h2' } = Astro.props;
+const H = headingLevel;
+const base = import.meta.env.BASE_URL;
+const date = item.publishedAt ?? null;
+---
+<li class="card">
+  <article>
+    <H class="card-title">{item.title}</H>
+    {item.summary && <p class="card-summary">{item.summary}</p>}
+    <p class="card-meta">
+      <span class="card-source">{item.sourceName}</span>
+      <time datetime={date ?? undefined} data-local>{formatUtc(date)}</time>
+      <a class="chip" href={joinBase(base, `category/${item.category}/`)}>{categoryLabel[item.category]}</a>
+      <span class={`badge badge-${item.verification}`}>{VERIFICATION_LABEL[item.verification]}</span>
+      {item.incidentStatus && STATUS_LABEL[item.incidentStatus] && (
+        <span class={`badge status-${item.incidentStatus}`}>{STATUS_LABEL[item.incidentStatus]}</span>
+      )}
+    </p>
+    <p class="card-link">
+      <a href={item.originalUrl} rel="noopener noreferrer">Read original article<span class="sr-only"> “{item.title}”</span> at {item.sourceName}</a>
+      {item.relatedSources?.map((r) => (
+        <a href={r.originalUrl} rel="noopener noreferrer">Also at {r.sourceName}</a>
+      ))}
+    </p>
+  </article>
+</li>

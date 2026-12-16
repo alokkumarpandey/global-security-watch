@@ -1,0 +1,97 @@
+---
+import '../styles/global.css';
+import { categoryCounts, manifest } from '../lib/data.ts';
+import { formatUtc, joinBase } from '../lib/format.ts';
+import { site } from '../lib/schema.ts';
+
+interface Props {
+  title?: string;
+  description?: string;
+  noindex?: boolean;
+}
+const { title, description = site.description, noindex = false } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const url = (p = '') => joinBase(base, p);
+const pageTitle = title ? `${title} — ${site.name}` : `${site.name} — ${site.tagline}`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const path = Astro.url.pathname;
+const current = (p: string) => (path === url(p) ? 'page' : undefined);
+---
+<!doctype html>
+<html lang={site.language}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical.href} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title={`${site.name} RSS`} href={url('rss.xml')} />
+    <link rel="sitemap" href={url('sitemap-index.xml')} />
+    <script src={url('theme.js')} is:inline></script>
+  </head>
+  <body data-base={base} data-stale-after={site.staleAfterMinutes}>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href={url()}>
+          <img src={url('favicon.svg')} alt="" width="28" height="28" />
+          <span>{site.name}</span>
+        </a>
+        <form class="header-search" role="search" action={url()} method="get">
+          <label class="sr-only" for="header-q">Search stories</label>
+          <input id="header-q" name="q" type="search" placeholder="Search headlines" maxlength="100" />
+          <button type="submit">Search</button>
+        </form>
+        <button class="theme-toggle" type="button" id="theme-toggle" hidden aria-pressed="false">
+          <span class="sr-only">Dark theme</span><span aria-hidden="true">◐</span>
+        </button>
+      </div>
+      <nav class="wrap nav" aria-label="Main">
+        <a href={url()} aria-current={current('')}>Latest</a>
+        {categoryCounts.filter((c) => c.count > 0).map((c) => (
+          <a href={url(`category/${c.slug}/`)} aria-current={current(`category/${c.slug}/`)}>{c.label}</a>
+        ))}
+        <a href={url('archive/')} aria-current={current('archive/')}>Archive</a>
+        <a href={url('sources/')} aria-current={current('sources/')}>Sources</a>
+        <a href={url('about/')} aria-current={current('about/')}>About</a>
+      </nav>
+    </header>
+
+    {manifest.mode === 'fixture' && (
+      <p class="banner banner-demo" role="note"><strong>Demo data.</strong> These are made-up sample stories for testing, not real news.</p>
+    )}
+    <p class="banner banner-stale" id="stale-banner" role="status" hidden>
+      News may be out of date. The last successful refresh was more than {Math.round(site.staleAfterMinutes / 60)} hours ago.
+    </p>
+
+    <main id="main" class="wrap">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p id="freshness" data-last={manifest.lastSuccessfulCollection ?? ''}>
+          Last successful refresh: <time datetime={manifest.lastSuccessfulCollection ?? undefined} data-local>{formatUtc(manifest.lastSuccessfulCollection)}</time>.
+          {' '}News is refreshed {site.refreshDescription}; refreshes are best effort and may be delayed.
+        </p>
+        <p>
+          {site.name} lists headlines and links to the original publishers. It is not a news publisher and does not
+          cover every incident. Linked sites are run by third parties; we are not responsible for their content.
+        </p>
+        <p class="footer-links">
+          <a href={url('editorial-policy/')}>Editorial and corrections policy</a>
+          <a href={url('sources/')}>Source directory</a>
+          <a href={url('rss.xml')}>RSS feed</a>
+          <a href={site.repositoryUrl} rel="noopener noreferrer">Source code</a>
+        </p>
+      </div>
+    </footer>
+    <script>
+      import '../scripts/site.ts';
+    </script>
+  </body>
+</html>

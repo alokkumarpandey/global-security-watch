@@ -1,0 +1,40 @@
+# Checks every push and pull request with demo data only: no secrets, no network collection,
+# no state writes, no deployment, read-only token.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  ASTRO_TELEMETRY_DISABLED: '1'
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm run collect -- --fixture
+      - run: npm run validate
+      - run: npm run typecheck
+      - run: npm run build
+      - run: npm run check:size
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e

@@ -1,0 +1,29 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { joinBase } from '../lib/format.ts';
+import { site } from '../lib/schema.ts';
+const base = import.meta.env.BASE_URL;
+---
+<Layout title="About" description={`What ${site.name} is and how it works.`}>
+  <article class="prose">
+    <h1 class="page-title">About {site.name}</h1>
+    <p>{site.name} is a free, non-commercial index of cybersecurity incidents, advisories and service outages. It collects headlines from a small set of approved official sources, shows a short factual description, and sends you to the original page to read more.</p>
+    <h2>What it is not</h2>
+    <ul>
+      <li>It is not a news publisher and does not write or republish articles.</li>
+      <li>It does not cover every incident, and it is not a real-time alerting service.</li>
+      <li>It does not use AI to write summaries.</li>
+    </ul>
+    <h2>How it works</h2>
+    <p>{site.refreshDescription.charAt(0).toUpperCase() + site.refreshDescription.slice(1)}, an automated job checks each approved source, keeps only the fields that source allows, removes duplicates, sorts stories into categories using simple keyword rules, and rebuilds this website. Stories are kept for {site.retention.newsDays} days and then removed. Refreshes are best effort and can be delayed; the time of the last successful refresh is shown at the bottom of every page.</p>
+    <h2>Labels</h2>
+    <dl>
+      <dt>Official statement</dt><dd>Published by the organisation itself, a government agency, or the provider's own status page. An official statement is not independent confirmation.</dd>
+      <dt>Reported by publisher</dt><dd>Reported by a news publisher. We do not treat a story as confirmed just because several sites repeat it.</dd>
+      <dt>Investigating / Identified / Monitoring / Resolved</dt><dd>The incident status exactly as the provider's status page reports it.</dd>
+    </dl>
+    <h2>Privacy</h2>
+    <p>No accounts, no analytics, no advertising and no tracking. The only thing stored in your browser is your light or dark theme choice.</p>
+    <p>Read the <a href={joinBase(base, 'editorial-policy/')}>editorial and corrections policy</a> or see the <a href={joinBase(base, 'sources/')}>source directory</a>.</p>
+  </article>
+</Layout>

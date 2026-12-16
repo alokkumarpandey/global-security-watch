@@ -1,0 +1,29 @@
+{
+  "name": "Global Security Watch",
+  "tagline": "Cybersecurity incidents, advisories and outages — linked to the original source.",
+  "description": "A non-commercial index of cybersecurity incident headlines from official advisories and status pages. Every entry links to the original publisher.",
+  "language": "en",
+  "correctionsUrl": "https://github.com/alokkumarpandey/global-security-watch/issues/new?template=correction.md",
+  "repositoryUrl": "https://github.com/alokkumarpandey/global-security-watch",
+  "colors": { "brand": "#0b2545", "accent": "#1d6fd8", "accentDark": "#6ea8ff" },
+  "pageSize": 25,
+  "staleAfterMinutes": 1800,
+  "refreshDescription": "once a day",
+  "userAgent": "GlobalSecurityWatch/1.0 (+https://github.com/alokkumarpandey/global-security-watch)",
+  "collection": {
+    "concurrency": 4,
+    "timeoutMs": 15000,
+    "maxRetries": 2,
+    "maxRetryAfterSeconds": 60,
+    "defaultMaxBytes": 2097152,
+    "cadenceSlackMinutes": 5
+  },
+  "retention": {
+    "newsDays": 90,
+    "maxRecords": 10000,
+    "maxStateBytes": 26214400,
+    "seenDays": 120,
+    "maxSeen": 25000
+  },
+  "siteSize": { "warnBytes": 52428800, "maxBytes": 104857600 }
+}

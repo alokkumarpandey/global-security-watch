@@ -1,0 +1,63 @@
+---
+import Layout from '../layouts/Layout.astro';
+import NewsCard from '../components/NewsCard.astro';
+import { categoryCounts, news } from '../lib/data.ts';
+import { joinBase } from '../lib/format.ts';
+import { site } from '../lib/schema.ts';
+
+const base = import.meta.env.BASE_URL;
+const first = news.slice(0, site.pageSize);
+const sourceNames = [...new Set(news.map((n) => n.sourceName))].sort();
+---
+<Layout>
+  <h1 class="page-title">Latest security incidents</h1>
+  <p class="lede">{site.tagline}</p>
+
+  <form id="filters" class="filters" hidden data-page-size={site.pageSize}>
+    <div class="field">
+      <label for="f-q">Keyword</label>
+      <input id="f-q" name="q" type="search" maxlength="100" autocomplete="off" />
+    </div>
+    <div class="field">
+      <label for="f-category">Category</label>
+      <select id="f-category" name="category">
+        <option value="">All categories</option>
+        {categoryCounts.map((c) => <option value={c.slug}>{c.label}</option>)}
+      </select>
+    </div>
+    <div class="field">
+      <label for="f-source">Source</label>
+      <select id="f-source" name="source">
+        <option value="">All sources</option>
+        {sourceNames.map((s) => <option value={s}>{s}</option>)}
+      </select>
+    </div>
+    <div class="field">
+      <label for="f-range">Date</label>
+      <select id="f-range" name="range">
+        <option value="">Whole archive</option>
+        <option value="24h">Last 24 hours</option>
+        <option value="7d">Last 7 days</option>
+        <option value="30d">Last 30 days</option>
+      </select>
+    </div>
+    <button type="reset" class="button-secondary" id="f-clear">Clear all</button>
+  </form>
+  <p class="note nojs-only">Filters and search need JavaScript. You can still browse by category or the <a href={joinBase(base, 'archive/')}>full archive</a>.</p>
+
+  <p id="result-count" class="result-count" role="status" aria-live="polite">Showing {first.length} of {news.length} stories</p>
+
+  {news.length === 0 && <p class="empty">No stories yet. Check back after the next refresh.</p>}
+  <ol id="news-list" class="news-list" data-total={news.length}>
+    {first.map((item) => <NewsCard item={item} />)}
+  </ol>
+  <p class="empty" id="no-results" hidden>No stories match these filters. <button type="button" class="link-button" id="no-results-clear">Clear all filters</button></p>
+
+  <p class="more">
+    <button type="button" id="load-more" class="button" hidden>Show more</button>
+    {news.length > site.pageSize && <a id="archive-link" href={joinBase(base, 'archive/2/')}>Older stories →</a>}
+  </p>
+</Layout>
+<script>
+  import '../scripts/feed.ts';
+</script>

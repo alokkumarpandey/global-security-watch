@@ -1,0 +1,49 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { health, manifest } from '../lib/data.ts';
+import { formatUtc } from '../lib/format.ts';
+import { sources } from '../lib/schema.ts';
+
+const TYPE: Record<string, string> = { government: 'Government', vendor: 'Vendor', 'official-status': 'Official status page', publisher: 'News publisher' };
+const REUSE: Record<string, string> = {
+  'permitted-feed-excerpt': 'Headline and a short excerpt from the official feed',
+  'permitted-metadata': 'Headline and link only',
+  'factual-template': 'Headline plus our own one-line status summary',
+  disabled: 'Not used',
+};
+const STATUS: Record<string, string> = { ok: 'Working', 'not-modified': 'Working (no change)', error: 'Failing', skipped: 'Waiting for next check' };
+const live = manifest.mode === 'fixture'
+  ? sources.filter((s) => s.enabled && s.endpoint)
+  : sources.filter((s) => s.enabled && s.endpoint && s.approval.approvedBy);
+const pending = sources.filter((s) => !live.includes(s));
+---
+<Layout title="Sources" description="Where the stories come from, and how each source is used.">
+  <h1 class="page-title">Source directory</h1>
+  <p class="lede">We only collect from sources that have been reviewed and approved. Each entry links to the original page.</p>
+  <div class="table-wrap stack-on-phone">
+    <table>
+      <caption class="sr-only">Approved sources and their health</caption>
+      <thead><tr><th scope="col">Source</th><th scope="col">Type</th><th scope="col">What we show</th><th scope="col">Status</th><th scope="col">Last success</th><th scope="col">Stories</th></tr></thead>
+      <tbody>
+        {live.map((s) => {
+          const h = health[s.id];
+          return (
+            <tr>
+              <th scope="row"><a href={s.homepage} rel="noopener noreferrer">{s.name}</a></th>
+              <td data-label="Type">{TYPE[s.sourceType]}</td>
+              <td data-label="What we show">{REUSE[s.reuseMode]}</td>
+              <td data-label="Status"><span class={`health health-${h?.lastStatus ?? 'none'}`}>{h ? STATUS[h.lastStatus] : 'Not checked yet'}</span>{h?.errorCode && <span class="muted"> ({h.errorCode})</span>}</td>
+              <td data-label="Last success"><time datetime={h?.lastSuccessAt ?? undefined} data-local>{formatUtc(h?.lastSuccessAt)}</time></td>
+              <td data-label="Stories">{h?.itemCount ?? 0}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+  <h2>Under review</h2>
+  <p>These sources are not collected until their terms have been checked and reuse is approved.</p>
+  <ul class="plain-list">
+    {pending.map((s) => <li><a href={s.homepage} rel="noopener noreferrer">{s.name}</a> <span class="muted">— {TYPE[s.sourceType]}</span></li>)}
+  </ul>
+</Layout>

@@ -1,0 +1,14 @@
+{
+  "fallback": "security-news",
+  "categories": [
+    { "slug": "ransomware", "label": "Ransomware", "keywords": ["ransomware", "extortion gang", "lockbit", "akira", "blackcat", "alphv", "clop", "play ransomware"] },
+    { "slug": "data-breach", "label": "Data breach", "keywords": ["data breach", "data leak", "records exposed", "leaked data", "stolen data", "exposed database", "breach notification"] },
+    { "slug": "ai-security", "label": "AI security", "keywords": ["prompt injection", "ai model", "llm", "machine learning model", "ai agent", "deepfake", "generative ai"] },
+    { "slug": "financial-security", "label": "Financial security", "keywords": ["banking trojan", "bank fraud", "payment fraud", "card skimming", "magecart", "cryptocurrency theft", "crypto exchange", "sim swap", "swift"] },
+    { "slug": "cyberattack", "label": "Cyberattack", "keywords": ["cyberattack", "cyber attack", "ddos", "hacked", "intrusion", "espionage", "apt", "threat actor", "phishing campaign", "malware campaign", "botnet", "supply chain attack"] },
+    { "slug": "vulnerability", "label": "Vulnerability", "keywords": ["vulnerability", "vulnerabilities", "cve-", "zero-day", "0-day", "exploited", "remote code execution", "patch"] },
+    { "slug": "advisory", "label": "Advisory", "keywords": ["advisory", "guidance", "alert", "directive"] },
+    { "slug": "outage", "label": "Outage", "keywords": ["outage", "degraded", "disruption", "increased error rates", "unavailable", "service incident"] },
+    { "slug": "security-news", "label": "Security news", "keywords": [] }
+  ]
+}

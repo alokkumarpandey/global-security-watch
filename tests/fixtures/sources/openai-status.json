@@ -1,0 +1,76 @@
+{
+ "page": {
+  "id": "x",
+  "name": "OpenAI"
+ },
+ "incidents": [
+  {
+   "id": "openaisample0",
+   "name": "Elevated errors for API requests",
+   "status": "resolved",
+   "impact": "minor",
+   "created_at": "2026-12-16T04:00:00.000Z",
+   "updated_at": "2026-12-16T05:00:00.000Z",
+   "started_at": "2026-12-16T04:00:00.000Z",
+   "shortlink": "https://stspg.io/sample",
+   "incident_updates": [
+    {
+     "id": "u0",
+     "status": "resolved",
+     "body": "Provider prose that must never be copied."
+    }
+   ]
+  },
+  {
+   "id": "openaisample1",
+   "name": "Degraded performance in ChatGPT",
+   "status": "monitoring",
+   "impact": "major",
+   "created_at": "2026-12-14T12:00:00.000Z",
+   "updated_at": "2026-12-14T13:00:00.000Z",
+   "started_at": "2026-12-14T12:00:00.000Z",
+   "shortlink": "https://stspg.io/sample",
+   "incident_updates": [
+    {
+     "id": "u1",
+     "status": "monitoring",
+     "body": "Provider prose that must never be copied."
+    }
+   ]
+  },
+  {
+   "id": "openaisample2",
+   "name": "Some files fail to upload",
+   "status": "identified",
+   "impact": "none",
+   "created_at": "2026-12-12T20:00:00.000Z",
+   "updated_at": "2026-12-12T21:00:00.000Z",
+   "started_at": "2026-12-12T20:00:00.000Z",
+   "shortlink": "https://stspg.io/sample",
+   "incident_updates": [
+    {
+     "id": "u2",
+     "status": "identified",
+     "body": "Provider prose that must never be copied."
+    }
+   ]
+  },
+  {
+   "id": "openaisample3",
+   "name": "Increased latency for image generation",
+   "status": "investigating",
+   "impact": "critical",
+   "created_at": "2026-12-11T04:00:00.000Z",
+   "updated_at": "2026-12-11T05:00:00.000Z",
+   "started_at": "2026-12-11T04:00:00.000Z",
+   "shortlink": "https://stspg.io/sample",
+   "incident_updates": [
+    {
+     "id": "u3",
+     "status": "investigating",
+     "body": "Provider prose that must never be copied."
+    }
+   ]
+  }
+ ]
+}

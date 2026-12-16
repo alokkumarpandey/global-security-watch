@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel><title>Amazon Web Services Service Status (sample)</title><link>https://example.org/</link><description>Sample fixture</description>
+<item><title><![CDATA[Service disruption: Increased Error Rates]]></title><link>https://status.aws.amazon.com/</link><pubDate>Tue, 15 Dec 2026 21:00:00 +0000</pubDate><guid isPermaLink="false">https://status.aws.amazon.com/#ec2-sample-1_1</guid><description><![CDATA[Long AWS prose that must never be copied into a summary.]]></description></item>
+<item><title><![CDATA[Informational message: Increased API latency]]></title><link>https://status.aws.amazon.com/</link><pubDate>Sun, 13 Dec 2026 19:00:00 +0000</pubDate><guid isPermaLink="false">https://status.aws.amazon.com/#lambda-sample-1_2</guid><description><![CDATA[Long AWS prose that must never be copied into a summary.]]></description></item>
+<item><title><![CDATA[Service is operating normally: [RESOLVED] Increased Error Rates]]></title><link>https://status.aws.amazon.com/</link><pubDate>Fri, 11 Dec 2026 17:00:00 +0000</pubDate><guid isPermaLink="false">https://status.aws.amazon.com/#ec2-sample-1_3</guid><description><![CDATA[Long AWS prose that must never be copied into a summary.]]></description></item>
+</channel></rss>
