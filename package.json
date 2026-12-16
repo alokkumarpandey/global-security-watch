@@ -13,7 +13,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit && astro check",
+    "typecheck": "astro sync && tsc --noEmit && astro check",
     "test": "vitest run",
     "test:e2e": "playwright test",
     "collect": "node scripts/collect.ts",
