@@ -24,9 +24,9 @@ const date = item.publishedAt ?? null;
       )}
     </p>
     <p class="card-link">
-      <a href={item.originalUrl} rel="noopener noreferrer">Read original article<span class="sr-only"> “{item.title}”</span> at {item.sourceName}</a>
+      <a href={item.originalUrl} target="_blank" rel="noopener noreferrer">Read original article<span class="sr-only"> “{item.title}”</span> at {item.sourceName}<span class="sr-only"> (opens in a new tab)</span><span class="ext" aria-hidden="true">↗</span></a>
       {item.relatedSources?.map((r) => (
-        <a href={r.originalUrl} rel="noopener noreferrer">Also at {r.sourceName}</a>
+        <a href={r.originalUrl} target="_blank" rel="noopener noreferrer">Also at {r.sourceName}<span class="sr-only"> (opens in a new tab)</span><span class="ext" aria-hidden="true">↗</span></a>
       ))}
     </p>
   </article>

@@ -29,6 +29,8 @@ test('home shows the latest 25 demo stories with links to the original', async (
   for (const link of await links.all()) {
     expect(await link.getAttribute('href')).toMatch(/^https:\/\//);
     expect(await link.getAttribute('rel')).toBe('noopener noreferrer');
+    expect(await link.getAttribute('target')).toBe('_blank');
+    await expect(link).toContainText('(opens in a new tab)');
   }
   // Every internal link respects the Pages base path.
   for (const href of await page.locator('a[href^="/"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')))) {
@@ -47,6 +49,10 @@ test('filters combine, update the URL and can be cleared', async ({ page }) => {
   await page.getByLabel('Keyword').fill('webhooks');
   await expect(cards(page)).toHaveCount(1);
   await expect(cards(page).first()).toContainText('Incident with Webhooks');
+  // Cards drawn by the filter script open publishers in a new tab too.
+  const drawn = cards(page).first().locator('.card-link a');
+  await expect(drawn).toHaveAttribute('target', '_blank');
+  await expect(drawn).toHaveAttribute('rel', 'noopener noreferrer');
   await page.getByLabel('Keyword').fill('nothing-matches-this');
   await expect(page.locator('#no-results')).toBeVisible();
   await page.locator('#no-results-clear').click();

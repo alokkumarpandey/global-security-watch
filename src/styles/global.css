@@ -107,6 +107,7 @@ main { padding-top: 1.5rem; padding-bottom: 3rem; min-height: 60vh; }
 .status-monitoring { color: var(--warn); border-color: currentColor; }
 .card-link { margin: 0; display: flex; flex-wrap: wrap; gap: .25rem 1rem; font-size: .95rem; }
 .card-link a { font-weight: 600; }
+.ext { margin-left: .25rem; font-size: .85em; text-decoration: none; display: inline-block; }
 
 .more { display: flex; gap: 1rem; align-items: center; justify-content: center; margin-top: 1.25rem; }
 .pager { display: flex; justify-content: space-between; align-items: center; margin-top: 1.5rem; gap: 1rem; }

@@ -35,6 +35,17 @@ if (form && list && count && more && noResults) {
     return e;
   };
 
+  // Links to publishers open in a new tab; say so to screen readers, show a small arrow to everyone else.
+  function newTab(link: HTMLAnchorElement, href: string) {
+    link.href = href;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    const mark = el('span', 'ext', '↗');
+    mark.setAttribute('aria-hidden', 'true');
+    link.append(el('span', 'sr-only', ' (opens in a new tab)'), mark);
+    return link;
+  }
+
   function renderCard(item: NewsItem): HTMLLIElement {
     const li = el('li', 'card');
     const art = el('article');
@@ -55,14 +66,9 @@ if (form && list && count && more && noResults) {
     const links = el('p', 'card-link');
     const a = el('a', undefined, 'Read original article');
     a.append(el('span', 'sr-only', ` “${item.title}”`), document.createTextNode(` at ${item.sourceName}`));
-    a.href = item.originalUrl;
-    a.rel = 'noopener noreferrer';
-    links.append(a);
+    links.append(newTab(a, item.originalUrl));
     for (const r of item.relatedSources ?? []) {
-      const ra = el('a', undefined, `Also at ${r.sourceName}`);
-      ra.href = r.originalUrl;
-      ra.rel = 'noopener noreferrer';
-      links.append(ra);
+      links.append(newTab(el('a', undefined, `Also at ${r.sourceName}`), r.originalUrl));
     }
     art.append(links);
     li.append(art);
