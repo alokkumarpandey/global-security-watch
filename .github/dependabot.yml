@@ -5,6 +5,12 @@ updates:
     schedule: { interval: weekly }
     groups:
       all-npm: { patterns: ['*'] }
+    ignore:
+      # typescript-eslint (<6.1) and @astrojs/check (^5 || ^6) do not accept TypeScript 7 yet,
+      # so Dependabot fails with "Error while updating peer dependency". Remove this once both
+      # list TypeScript 7 in their peerDependencies.
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: weekly }
